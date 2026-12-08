@@ -1,7 +1,7 @@
 services:
   web:
-    build: .
+    image: mendhak/http-https-echo:43
     environment:
-      - PORT=6123
+      - HTTP_PORT=8888
     ports:
-      - "4000:6123"
+      - "8000:8888"
